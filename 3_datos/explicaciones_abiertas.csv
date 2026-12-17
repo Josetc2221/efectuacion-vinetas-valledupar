@@ -1,0 +1,28 @@
+﻿participante,version,vineta,historia,eleccion,explicacion
+P001,B2-4b,B-U0E0C0R1,B,Efectual,para controlar el riesgo
+P002,B2-4a,C-U0E1C0R0,C,Causal,.
+P003,B2-4a,C-U0E1C0R0,C,Causal,.
+P004,B2-3b,A-U0E1C1R1,A,Causal,necesito saber la demanda.
+P005,B2-3a,C-U0E0C1R0,C,Efectual,Realizar un análisis previo o estudio de mercado según años anteriores y proponer la estrategia que alcance más clientes y garantice las ventas
+P006,B2-2b,B-U1E1C1R0,B,Causal,.
+P007,B2-2b,B-U1E1C1R0,B,Efectual,.
+P008,B2-2a,C-U1E0C1R1,C,Efectual,conectar con los tenderos
+P009,B2-2a,C-U1E0C1R1,C,Efectual,no se
+P010,B2-1b,B-U1E0C0R0,B,Efectual,necesito saber cuanto se arriesga del capital
+P011,B2-1a,D-U1E1C0R1,D,Causal,.
+P012,B2-1a,D-U1E1C0R1,D,Causal,"La situaciones todo depende de cómo tratar antes de buscar la solución, pensar cuál es la problemática de fondo y ahí si buscar una solución más apropiada"
+P013,B1-4b,A-U1E0C0R1,A,Causal,Se tiene buen presupuesto. La dueña cuenta con buen tiempo. Las tiendas de barrio es un canal masivo que posiblemente varias de ellas están en las redes de la dueña.
+P014,B1-4b,A-U1E0C0R1,A,Causal,conocer como se comporta el mercado
+P015,B1-4a,B-U0E1C1R0,B,Efectual,es mejor tener control sobre las pérdidas posibles que estimar ganancias y tomar decisiones en base a ellas
+P016,B1-4a,B-U0E1C1R0,B,Causal,"tiene buen record de ventas, y un margen de rentabilidad q le permite aguantar la inversion, no son productos q expiren luego puede tomar decisiones en el futuro de promocionar el producto si fuera necesario sin sacrificar mucho las utilidades"
+P017,B1-3b,D-U1E0C1R0,D,Efectual,
+P018,B1-3b,D-U1E0C1R0,D,Causal,
+P019,B1-3a,A-U0E0C0R0,A,Causal,.
+P020,B1-3a,A-U0E0C0R0,A,Efectual,A veces los tiempos y la urgencia no permite desarrollar estudios y proyecciones. En algunos casos se hace más un proceso de improvisación.
+P021,B1-3a,A-U0E0C0R0,A,Efectual,Los ejercicios como encuestas me demostraron por experiencia que son poco consecuentes con la realidad
+P022,B1-2a,D-U0E0C1R1,D,Causal,.
+P023,B1-2a,D-U0E0C1R1,D,Efectual,"Por oportunidad. Si varios clientes tienen una necesidad, muy seguramente haya un público grande que también la tenga y aunque sea un poco riesgoso por no saber cómo te irá de todas formas de eso trata crear empresa, de tomar riesgos y desiciones aunque no esté seguro."
+P024,B1-2a,D-U0E0C1R1,D,Efectual,"Actualmente tiene una capacidad instalada que puede aprovechar programando bien la producción, así puede diversificar ingresos y a lo mejor superar el beneficio esperado inicialmente."
+P025,B1-2a,D-U0E0C1R1,D,Efectual,"La primera opción se apega rígidamente al plan original, desaprovechando tanto el interés inmediato de los clientes como la flexibilidad financiera de poder testear el nuevo producto sin penalización."
+P026,B1-1b,D-U1E1C0R0,D,Causal,"Fortalecer lo que los ha posicionado en el mercado, por mejorar se de aumentar el tiempo en dedicacion de la dueña en la campaña"
+P027,B1-1b,D-U1E1C0R0,D,Efectual,no se

@@ -1,0 +1,28 @@
+﻿participante,version,bloque,pasa_atencion,realismo_global,rol,experiencia,autonomia,formacion,antiguedad_empresa,trabajadores,sector,tipo_clientes,tipo_oferta,lanzo_nuevo_producto,nuevo_segmento
+P001,B2-4b,2,Sí,7,Fundador(a)/Propietario(a),4 a 7 años,Decido directamente,Universitaria o posgrado,4 a 6 años,2 a 5,Servicios,Mixto,Servicio,Sí,Sí
+P002,B2-4a,2,Sí,6,Fundador(a)/Propietario(a),1 a 3 años,Decido en conjunto con socios,Ninguna,4 a 6 años,6 a 10,Otro,Consumidor final (B2C),Producto físico,Sí,No
+P003,B2-4a,2,Sí,5,Otro,4 a 7 años,Decido directamente,Cursos cortos/talleres,Más de 10 años,1 (solo fundador),Turismo,Consumidor final (B2C),Servicio,No,No
+P004,B2-3b,2,Sí,5,Fundador(a)/Propietario(a),1 a 3 años,Propongo y ejecuto con aprobación,Cursos cortos/talleres,1 a 3 años,2 a 5,Servicios,Mixto,Servicio,Sí,Sí
+P005,B2-3a,2,No,7,Fundador(a)/Propietario(a),1 a 3 años,Decido directamente,Universitaria o posgrado,1 a 3 años,1 (solo fundador),Otro,Consumidor final (B2C),Ambos,Sí,Sí
+P006,B2-2b,2,Sí,4,Fundador(a)/Propietario(a),1 a 3 años,Decido en conjunto con socios,Universitaria o posgrado,1 a 3 años,6 a 10,Comercio,Consumidor final (B2C),Producto físico,Sí,No
+P007,B2-2b,2,Sí,7,Otro,4 a 7 años,Propongo y ejecuto con aprobación,Universitaria o posgrado,Más de 10 años,11 a 50,Servicios,Otras empresas (B2B),Servicio,Sí,No
+P008,B2-2a,2,Sí,6,Otro,Menos de 1 año,Decido directamente,Ninguna,1 a 3 años,6 a 10,Alimentos/gastronomía,Mixto,Ambos,No,Sí
+P009,B2-2a,2,Sí,7,Gerente general,8 a 15 años,Propongo y ejecuto con aprobación,Técnica/tecnológica,7 a 10 años,1 (solo fundador),Comercio,Mixto,Producto físico,No,Sí
+P010,B2-1b,2,Sí,6,Socio(a),4 a 7 años,Decido en conjunto con socios,Universitaria o posgrado,Menos de 1 año,11 a 50,Otro,Mixto,Ambos,Sí,No
+P011,B2-1a,2,Sí,4,Responsable comercial/mercadeo,Más de 15 años,Propongo y ejecuto con aprobación,Ninguna,7 a 10 años,6 a 10,Alimentos/gastronomía,Consumidor final (B2C),Producto físico,Sí,No
+P012,B2-1a,2,Sí,7,Responsable comercial/mercadeo,1 a 3 años,Decido en conjunto con socios,Técnica/tecnológica,1 a 3 años,2 a 5,Alimentos/gastronomía,Consumidor final (B2C),Producto físico,Sí,Sí
+P013,B1-4b,1,Sí,6,Fundador(a)/Propietario(a),8 a 15 años,Decido directamente,Técnica/tecnológica,1 a 3 años,2 a 5,Comercio,Consumidor final (B2C),Producto físico,Sí,Sí
+P014,B1-4b,1,Sí,4,Otro,1 a 3 años,Propongo y ejecuto con aprobación,Cursos cortos/talleres,Menos de 1 año,11 a 50,Servicios,Otras empresas (B2B),Servicio,Sí,No
+P015,B1-4a,1,Sí,7,Fundador(a)/Propietario(a),8 a 15 años,Decido directamente,Universitaria o posgrado,4 a 6 años,2 a 5,Servicios,Mixto,Servicio,Sí,No
+P016,B1-4a,1,Sí,3,Fundador(a)/Propietario(a),8 a 15 años,Decido directamente,Universitaria o posgrado,4 a 6 años,11 a 50,Comercio,Otras empresas (B2B),Producto físico,Sí,No
+P017,B1-3b,1,Sí,6,Fundador(a)/Propietario(a),1 a 3 años,Decido directamente,Cursos cortos/talleres,Menos de 1 año,1 (solo fundador),Agroindustria,Otras empresas (B2B),Producto físico,No,No
+P018,B1-3b,1,Sí,7,Otro,8 a 15 años,Propongo y ejecuto con aprobación,Cursos cortos/talleres,Menos de 1 año,1 (solo fundador),Turismo,Mixto,Ambos,Sí,Sí
+P019,B1-3a,1,Sí,4,Otro,1 a 3 años,Propongo y ejecuto con aprobación,Cursos cortos/talleres,1 a 3 años,6 a 10,Comercio,Consumidor final (B2C),Producto físico,Sí,Sí
+P020,B1-3a,1,Sí,6,Responsable comercial/mercadeo,8 a 15 años,Propongo y ejecuto con aprobación,Universitaria o posgrado,4 a 6 años,11 a 50,Comercio,Consumidor final (B2C),Producto físico,Sí,Sí
+P021,B1-3a,1,Sí,6,Gerente general,8 a 15 años,Decido en conjunto con socios,Universitaria o posgrado,1 a 3 años,6 a 10,Comercio,Consumidor final (B2C),Servicio,No,Sí
+P022,B1-2a,1,Sí,4,Socio(a),1 a 3 años,Propongo y ejecuto con aprobación,Cursos cortos/talleres,4 a 6 años,6 a 10,Servicios,Consumidor final (B2C),Ambos,Sí,Sí
+P023,B1-2a,1,Sí,7,Fundador(a)/Propietario(a),Menos de 1 año,Decido en conjunto con socios,Cursos cortos/talleres,Menos de 1 año,2 a 5,Servicios,Mixto,Servicio,Sí,Sí
+P024,B1-2a,1,Sí,4,Socio(a),4 a 7 años,Decido en conjunto con socios,Universitaria o posgrado,4 a 6 años,6 a 10,Servicios,Otras empresas (B2B),Servicio,No,No
+P025,B1-2a,1,Sí,5,Socio(a),1 a 3 años,Decido en conjunto con socios,Cursos cortos/talleres,1 a 3 años,2 a 5,Servicios,Mixto,Servicio,Sí,Sí
+P026,B1-1b,1,No,7,Fundador(a)/Propietario(a),8 a 15 años,Decido directamente,Universitaria o posgrado,7 a 10 años,2 a 5,Comercio,Mixto,Ambos,No,No
+P027,B1-1b,1,Sí,4,Gerente general,Más de 15 años,Decido directamente,Técnica/tecnológica,4 a 6 años,11 a 50,Otro,Consumidor final (B2C),Producto físico,No,No

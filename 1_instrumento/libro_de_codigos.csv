@@ -1,0 +1,10 @@
+﻿Código,Categoría,Lógica,Definición
+PRED,Predicción,Causal,"Necesidad de saber, estimar o investigar antes de actuar"
+PLAN,Planificación,Causal,"Fijar metas, secuencias o planes antes de ejecutar"
+RET,Retorno esperado,Causal,"Elegir según ganancia, margen o rentabilidad esperada"
+PERD,Pérdida asequible,Efectual,Limitar lo que se puede perder; arriesgar solo lo tolerable
+EXP,Experimentación,Efectual,"Probar en pequeño, aprender de la respuesta y ajustar"
+COMP,Compromiso con otros actores,Efectual,"Apoyarse en lo que ofrece un cliente, aliado o socio"
+ADAP,Adaptación a lo inesperado,Efectual,Aprovechar sorpresas o pedidos inesperados
+RIESGO,Evitación del riesgo,Ambas,Evitar comprometer recursos por temor a perder
+OTRO,Otro,—,No encaja en las anteriores

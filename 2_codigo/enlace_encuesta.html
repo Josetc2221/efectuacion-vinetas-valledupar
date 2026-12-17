@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Encuesta sobre decisiones de mercadeo</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; padding: 40px 20px; text-align: center; color: #1f2937; background: #f8fafc; }
+  main { max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 22px; margin-bottom: 8px; }
+  p { line-height: 1.5; }
+  .btn { display: inline-block; margin-top: 14px; padding: 14px 28px; background: #0f766e; color: #fff;
+         border-radius: 10px; text-decoration: none; font-size: 18px; font-weight: bold; border: 0; cursor: pointer; }
+  .muted { color: #64748b; font-size: 14px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Encuesta sobre decisiones de mercadeo</h1>
+  <p class="muted">Universidad Nacional de Colombia, Sede La Paz</p>
+  <p id="msg">Abriendo la encuesta…</p>
+  <p><a id="btn" class="btn" href="#" hidden>Abrir la encuesta</a></p>
+</main>
+<script>
+  // ÚNICO CAMBIO NECESARIO: pega aquí la URL de la aplicación web de Apps Script (termina en /exec).
+  var WEBAPP = 'PEGA_AQUI_LA_URL_DE_LA_APLICACION_WEB';
+
+  // ?modo=piloto en el enlace → formularios del piloto; sin parámetro → encuesta real.
+  var piloto = new URLSearchParams(location.search).get('modo') === 'piloto';
+  var CLAVE = 'encuesta_mercadeo_v3' + (piloto ? '_piloto' : '');
+  var msg = document.getElementById('msg'), btn = document.getElementById('btn');
+
+  function abrir(url) {
+    btn.href = url;
+    location.replace(url);   // la página misma cambia de dirección: no es una ventana emergente
+    setTimeout(function () { msg.textContent = 'Si la encuesta no se abrió, toca el botón.'; btn.hidden = false; }, 2500);
+  }
+
+  function fallar(texto) {
+    msg.textContent = texto;
+    btn.textContent = 'Intentar de nuevo';
+    btn.href = location.href;
+    btn.hidden = false;
+  }
+
+  // Si esta persona ya abrió el enlace en este navegador, vuelve al mismo formulario:
+  // recargar la página no le cambia la versión ni gasta otro turno de la asignación.
+  var guardada = null;
+  try { guardada = localStorage.getItem(CLAVE); } catch (e) {}
+  if (guardada) {
+    abrir(guardada);
+  } else if (WEBAPP.indexOf('/exec') < 0) {
+    fallar('El enlace de la encuesta todavía no está configurado.');
+  } else {
+    fetch(WEBAPP + '?formato=json' + (piloto ? '&modo=piloto' : ''), { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!j.ok || !j.url) { fallar(j.mensaje || 'La encuesta no está disponible en este momento.'); return; }
+        try { localStorage.setItem(CLAVE, j.url); } catch (e) {}
+        abrir(j.url);
+      })
+      .catch(function () {
+        fallar('No se pudo abrir la encuesta. Revisa tu conexión e inténtalo de nuevo.');
+      });
+  }
+</script>
+</body>
+</html>

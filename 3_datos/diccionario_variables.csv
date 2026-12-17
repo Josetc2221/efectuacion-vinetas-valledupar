@@ -1,0 +1,47 @@
+﻿archivo,variable,descripcion,valores
+datos_decisiones.csv,participante,Código anónimo del participante (P001–P027),texto
+datos_decisiones.csv,version,Formulario respondido: versión base (B1-1 a B2-4) y orden «a» o «b»,texto
+datos_decisiones.csv,bloque,Bloque experimental (1 = paridad par; 2 = paridad impar),"1, 2"
+datos_decisiones.csv,orden,Posición de la viñeta dentro del formulario,1–8
+datos_decisiones.csv,vineta,"ID de la viñeta: historia y niveles de los factores (p. ej., A-U1E0C1R0)",texto
+datos_decisiones.csv,historia,Historia o familia de decisión: A = predicción vs. experimentación (dulces típicos); B = retorno esperado vs. pérdida asequible (guayaberas); C = planificación vs. co-creación (café); D = adherencia al plan vs. contingencias (almuerzos),"A, B, C, D"
+datos_decisiones.csv,celda,Combinación de niveles de los cuatro factores,texto
+datos_decisiones.csv,X1_incertidumbre,Incertidumbre del mercado (rango de ventas históricas),0 = baja (±15–17%); 1 = alta (±58–60%)
+datos_decisiones.csv,X2_escasez,Escasez de recursos (dinero y horas semanales),0 = recursos adecuados; 1 = escasos
+datos_decisiones.csv,X3_compromiso,Compromiso de un aliado,0 = sin compromiso; 1 = compromiso presente
+datos_decisiones.csv,X4_reversibilidad,Reversibilidad de la promoción,0 = pago completo por adelantado; 1 = pago semanal cancelable
+datos_decisiones.csv,efectual_primero,Posición de la opción efectual en pantalla,0 = segunda; 1 = primera
+datos_decisiones.csv,Y,Acción elegida como primer paso (variable dependiente),0 = causal; 1 = efectual
+datos_decisiones.csv,confianza,Seguridad en la elección,1 = nada seguro/a … 7 = totalmente seguro/a
+datos_decisiones.csv,escala_combinada,Elección y confianza combinadas,1 = causal con total seguridad … 14 = efectual con total seguridad
+datos_decisiones.csv,pasa_atencion,Respondió «Casi siempre» en la pregunta de atención,"TRUE, FALSE"
+datos_decisiones.csv,chk_previsibilidad,Chequeo: previsibilidad de la demanda (solo en las dos viñetas repasadas),1–7; vacío si no aplica
+datos_decisiones.csv,chk_dinero,Chequeo: limitación del dinero,1–7; vacío si no aplica
+datos_decisiones.csv,chk_tiempo,Chequeo: limitación del tiempo,1–7; vacío si no aplica
+datos_decisiones.csv,chk_compromiso,Chequeo: concreción del compromiso del aliado,1–7; vacío si no aplica
+datos_decisiones.csv,chk_reversibilidad,Chequeo: facilidad para evitar los costos de las semanas restantes,1–7; vacío si no aplica
+datos_decisiones.csv,realismo_situacion,Realismo de la situación (solo en el piloto),1–7; vacío en el estudio principal
+datos_participantes.csv,participante,Código anónimo del participante,texto
+datos_participantes.csv,version,Formulario respondido,texto
+datos_participantes.csv,bloque,Bloque experimental,"1, 2"
+datos_participantes.csv,pasa_atencion,Respondió correctamente la pregunta de atención,"Sí, No"
+datos_participantes.csv,realismo_global,Qué tan realistas le parecieron las situaciones,1 = nada realistas … 7 = muy realistas
+datos_participantes.csv,rol,Rol principal en la empresa,categorías del cuestionario
+datos_participantes.csv,experiencia,Años de experiencia emprendedora o directiva,categorías del cuestionario
+datos_participantes.csv,autonomia,Nivel de autonomía en decisiones de mercadeo,categorías del cuestionario
+datos_participantes.csv,formacion,"Formación previa en administración, negocios o mercadeo",categorías del cuestionario
+datos_participantes.csv,antiguedad_empresa,Antigüedad de la empresa,categorías del cuestionario
+datos_participantes.csv,trabajadores,Número total de trabajadores (incluidos socios activos),categorías del cuestionario
+datos_participantes.csv,sector,Sector económico principal,categorías del cuestionario
+datos_participantes.csv,tipo_clientes,Tipo de clientes principales,"B2C, B2B, Mixto"
+datos_participantes.csv,tipo_oferta,Tipo de oferta principal,"Producto físico, Servicio, Ambos"
+datos_participantes.csv,lanzo_nuevo_producto,Lanzó un producto o servicio nuevo en el último año,"Sí, No"
+datos_participantes.csv,nuevo_segmento,Empezó a venderle a un nuevo segmento en el último año,"Sí, No"
+explicaciones_abiertas.csv,participante,Código anónimo del participante,texto
+explicaciones_abiertas.csv,version,Formulario respondido,texto
+explicaciones_abiertas.csv,vineta,Viñeta en la que se pidió la explicación,texto
+explicaciones_abiertas.csv,historia,Historia de esa viñeta,"A, B, C, D"
+explicaciones_abiertas.csv,eleccion,Acción elegida en esa viñeta,"Causal, Efectual"
+explicaciones_abiertas.csv,explicacion,Explicación abierta tal como fue escrita (vacía si no se respondió),texto
+respuestas_anonimizadas.xlsx,(pestañas Resp B1-1a … B2-4b),"Exportación de Google Forms, una pestaña por formulario, sin la marca temporal ni los comentarios opcionales. Es la entrada del script de análisis",—
+respuestas_anonimizadas.xlsx,(pestaña Clave),Igual a 1_instrumento/diseno_formularios.csv: qué viñeta va en cada posición y qué texto de opción es causal o efectual,—
